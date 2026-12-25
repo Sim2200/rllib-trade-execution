@@ -5,9 +5,22 @@ one trading day, minimizing the implementation shortfall (bps) versus the
 arrival price, and compare them with TWAP, an immediate full sale, and the
 Almgren-Chriss schedule.
 
+Built for MSML610 (Fall 2026) at the University of Maryland. This repo
+mirrors the project directory
+[`UmdTask686_MSML610_Fall2026_RLlib`](https://github.com/gpsaggese/gpsaggese.github.io/tree/master/class_project/msml610/Fall2026/projects/UmdTask686_MSML610_Fall2026_RLlib)
+in the course repo, where the code was reviewed and merged in five pull
+requests ([#725](https://github.com/gpsaggese/gpsaggese.github.io/pull/725),
+[#873](https://github.com/gpsaggese/gpsaggese.github.io/pull/873),
+[#952](https://github.com/gpsaggese/gpsaggese.github.io/pull/952),
+[#1127](https://github.com/gpsaggese/gpsaggese.github.io/pull/1127),
+[#1164](https://github.com/gpsaggese/gpsaggese.github.io/pull/1164)). The code
+imports the course `helpers` package and the Docker scripts expect the course
+repo layout, so to run it clone the course repo and follow How to Run from
+this directory. The notebooks here are committed with their outputs.
+
 - Issue: [#686](https://github.com/gpsaggese/gpsaggese.github.io/issues/686)
 - Spec:
-  [RLlib_Project_Description.md](../../../../project_descriptions/MSML610/RLlib_Project_Description.md),
+  [RLlib_Project_Description.md](https://github.com/gpsaggese/gpsaggese.github.io/blob/master/class_project/project_descriptions/MSML610/RLlib_Project_Description.md),
   Project 1
 - Video: [walkthrough](
   https://drive.google.com/file/d/1PINFCWO2zjXAE0zBeB0vblaSEgRTUpZQ/view)

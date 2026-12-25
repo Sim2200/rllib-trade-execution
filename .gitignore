@@ -1,1 +1,4 @@
 data/
+tmp.pytest.log
+tmp.pytest_repro.sh
+__pycache__/
